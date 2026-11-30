@@ -8,7 +8,7 @@ from pyaml.arrays.bpm_array import BPMArray
 # from pyaml.bpm.bpm_simple_model import ConfigModel as BPMSimpleModelConfig
 from pyaml.control.abstract_impl import RBpmArray
 from pyaml.control.deviceaccess import DeviceAccess
-from pyaml.diagnostics.bpm.bpm import BPM
+from pyaml.diagnostics.bpm import BPM
 from pydantic import BaseModel, ConfigDict
 
 from pyaml_cs_oa.controlsystem import OphydAsyncControlSystem
